@@ -1,4 +1,4 @@
-# Harness Debt
+# Harness 债务
 
 这个目录用于记录“已经被观察到，但还没适合写成 check 或 CI gate”的问题。
 

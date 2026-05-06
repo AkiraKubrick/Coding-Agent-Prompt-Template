@@ -1,9 +1,9 @@
-# Execution Plan Protocol
+# 任务计划协议
 
 对 non-trivial 任务，不再使用单一 `TASKS.md`。改用位于 `plans/active/` 的
-任务计划文件，作为 session 间共享的 task memory。
+任务计划文件，作为 session 间共享的任务记忆。
 
-## 什么时候必须建 plan
+## 什么时候必须创建 plan
 
 出现以下任一条件时，必须创建或更新 plan：
 
@@ -11,7 +11,7 @@
 - 任务会跨越多个会话
 - 任务需要做权衡或记录决策
 - 任务需要留下验证证据
-- 任务过程中会新增 durable knowledge
+- 任务过程中会新增持久知识
 
 ## 文件命名
 
@@ -28,36 +28,36 @@
 每个计划文件至少包含以下部分：
 
 ```md
-# Task Plan: <title>
+# 任务计划：<标题>
 
-## Goal
+## 目标
 
-## Scope
+## 范围
 
-## Phases
-- [ ] Phase 1
-- [ ] Phase 2
-- [ ] Phase 3
+## 阶段
+- [ ] 阶段 1
+- [ ] 阶段 2
+- [ ] 阶段 3
 
-## Decisions
+## 决策
 
-## Surprises
+## 意外情况
 
-## Validation
+## 验证
 
-## Outcomes
+## 结果
 
-## Status
+## 状态
 ```
 
 ## 更新规则
 
-- 开工前写 `Goal`、`Scope` 和 `Phases`
-- 每完成一个阶段就更新复选框和 `Status`
-- 出现新判断时写入 `Decisions`
-- 出现异常、失败尝试或上下文变化时写入 `Surprises`
-- 跑完检查后把结果写入 `Validation`
-- 结束时总结到 `Outcomes`
+- 开工前写 `目标`、`范围` 和 `阶段`
+- 每完成一个阶段就更新复选框和 `状态`
+- 出现新判断时写入 `决策`
+- 出现异常、失败尝试或上下文变化时写入 `意外情况`
+- 跑完检查后把结果写入 `验证`
+- 结束时把结果总结进 `结果`
 
 ## 生命周期
 

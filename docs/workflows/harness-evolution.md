@@ -1,14 +1,14 @@
-# Harness Evolution Workflow
+# Harness 自进化工作流
 
 Harness 不是静态模板，而是一套会随着项目反复运行而进化的工作系统。
 
-## Core Loop
+## 核心闭环
 
 使用下面的闭环：
 
 `observe -> classify -> encode -> verify -> archive -> prune`
 
-## Step 1: Observe
+## 第一步：Observe
 
 关注以下信号：
 
@@ -18,7 +18,7 @@ Harness 不是静态模板，而是一套会随着项目反复运行而进化的
 - 完成时总是缺少验证或证据
 - 某个规则写了很多，但从未真正影响行为
 
-## Step 2: Classify
+## 第二步：Classify
 
 把问题分到以下类型之一：
 
@@ -31,7 +31,7 @@ Harness 不是静态模板，而是一套会随着项目反复运行而进化的
 - `plan gap`
   上下文只在对话里，没有落地到 repo
 
-## Step 3: Encode
+## 第三步：Encode
 
 按信号强度写回不同层：
 
@@ -40,7 +40,7 @@ Harness 不是静态模板，而是一套会随着项目反复运行而进化的
 - 可执行问题 -> `checks/`
 - 需要追踪但暂时难以自动化 -> `docs/debt/`
 
-## Step 4: Verify
+## 第四步：Verify
 
 新规则不能只写进去，还要证明它真的被 harness 使用：
 
@@ -48,7 +48,7 @@ Harness 不是静态模板，而是一套会随着项目反复运行而进化的
 - 脚本规则至少应能在本地运行
 - 重要 gate 应该附带最小示例或说明
 
-## Step 5: Archive
+## 第五步：Archive
 
 任务结束后：
 
@@ -56,7 +56,7 @@ Harness 不是静态模板，而是一套会随着项目反复运行而进化的
 - 把关键证据写入 `evidence/`
 - 把真正持久的知识提炼到 `docs/`
 
-## Step 6: Prune
+## 第六步：Prune
 
 定期清理低价值约束：
 
@@ -65,7 +65,7 @@ Harness 不是静态模板，而是一套会随着项目反复运行而进化的
 - 从未被引用的模板说明
 - 模型能力已经内化、无需继续 scaffold 的细节
 
-## Promotion And Demotion Policy
+## 晋升与降级策略
 
 推荐的策略如下：
 

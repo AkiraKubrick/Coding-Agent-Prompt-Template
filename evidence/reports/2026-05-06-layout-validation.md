@@ -1,16 +1,16 @@
-# Layout Validation Report
+# 结构验证报告
 
-## Command
+## 执行命令
 
 ```bash
 bash checks/scripts/validate-harness-layout.sh
 ```
 
-## Result
+## 结果
 
 `harness layout ok`
 
-## Notes
+## 备注
 
-- Confirmed the new single-entrypoint harness structure is present.
-- Confirmed `AGENTS.md` still points to `docs/index.md` and `plans/PLANS.md`.
+- 已确认新的单入口 harness 结构存在。
+- 已确认 `AGENTS.md` 仍然指向 `docs/index.md` 和 `plans/PLANS.md`。

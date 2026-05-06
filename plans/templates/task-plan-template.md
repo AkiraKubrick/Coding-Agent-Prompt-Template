@@ -1,37 +1,37 @@
-# Task Plan: <title>
+# 任务计划：<标题>
 
-## Goal
+## 目标
 
-Describe the end state in one paragraph.
+用一段话描述最终希望达到的状态。
 
-## Scope
+## 范围
 
-- In scope:
-- Out of scope:
+- 范围内：
+- 范围外：
 
-## Phases
+## 阶段
 
-- [ ] Phase 1: Discover and frame
-- [ ] Phase 2: Implement or restructure
-- [ ] Phase 3: Verify and write back
+- [ ] 阶段 1：调研并确定边界
+- [ ] 阶段 2：实现、改造或重构
+- [ ] 阶段 3：验证并回写知识
 
-## Decisions
+## 决策
 
-- <decision>: <reason>
+- <决策>：<原因>
 
-## Surprises
+## 意外情况
 
-- <unexpected finding>: <response>
+- <意外发现>：<应对方式>
 
-## Validation
+## 验证
 
-- <check>: <result>
+- <检查项>：<结果>
 
-## Outcomes
+## 结果
 
-- <result>
+- <产出>
 
-## Status
+## 状态
 
-Current phase:
-Next action:
+当前阶段：
+下一步动作：

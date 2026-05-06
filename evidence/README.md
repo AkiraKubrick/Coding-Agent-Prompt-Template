@@ -1,11 +1,11 @@
-# Evidence
+# 证据目录
 
 这个目录用于保存完成证明，而不是再次重复规则。
 
 ## 用途
 
 - `baselines/`
-  保存基线输出、golden files、结构快照等
+  保存基线输出、golden file、结构快照等
 - `reports/`
   保存验证摘要、检查结果、人工 review 结论等
 - `incidents/`

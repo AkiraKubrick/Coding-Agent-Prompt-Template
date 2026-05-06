@@ -1,53 +1,52 @@
-# Task Plan: Harness Template Rework
+# 任务计划：Harness 模板重构
 
-## Goal
+## 目标
 
-Turn the repository from a prompt-template layout into a project-level harness
-template with a single tracked instruction entrypoint, a repo-backed record
-system, a plan lifecycle, and a minimal executable validation surface.
+把仓库从 prompt-template 布局改造成项目级 harness 模板，
+具备单一受控 instruction entrypoint、repo-backed record system、
+计划生命周期，以及最小可执行验证面。
 
-## Scope
+## 范围
 
-- In scope:
-  - Rewrite `AGENTS.md`
-  - Replace the old `CLAUDE.md` and `TASKS.md` model
-  - Add `docs/`, `plans/`, `checks/`, and `evidence/` scaffolding
-  - Update the README to explain the new harness model
-- Out of scope:
-  - Full CI integration
-  - Platform-specific adapter generators
+- 范围内：
+  - 重写 `AGENTS.md`
+  - 替换旧的 `CLAUDE.md` 和 `TASKS.md` 模式
+  - 增加 `docs/`、`plans/`、`checks/`、`evidence/` 骨架
+  - 更新 README，解释新的 harness 模型
+- 范围外：
+  - 完整 CI 集成
+  - 平台专用 adapter generator
 
-## Phases
+## 阶段
 
-- [x] Phase 1: Confirm target design and migration direction
-- [x] Phase 2: Replace the old template structure with harness scaffolding
-- [x] Phase 3: Verify the layout and archive the task record
+- [x] 阶段 1：确认目标设计和迁移方向
+- [x] 阶段 2：用 harness 骨架替换旧模板结构
+- [x] 阶段 3：验证结构并归档任务记录
 
-## Decisions
+## 决策
 
-- Keep `AGENTS.md` as the only tracked instruction entrypoint.
-- Move durable memory into versioned repo files instead of mirrored prompt files.
+- 保留 `AGENTS.md` 作为唯一受版本控制的指令入口。
+- 把持久记忆放进版本化 repo 文件，而不是镜像 prompt 文件。
 
-## Surprises
+## 意外情况
 
-- The repository still carried a mirrored `CLAUDE.md` and a static `TASKS.md`,
-  which made the source of truth ambiguous.
+- 仓库里仍然保留了镜像式 `CLAUDE.md` 和静态 `TASKS.md`，
+  这让 source of truth 变得模糊。
 
-## Validation
+## 验证
 
 - `bash checks/scripts/validate-harness-layout.sh` -> passed
-- Validation record written to `evidence/reports/2026-05-06-layout-validation.md`
+- 验证记录已写入 `evidence/reports/2026-05-06-layout-validation.md`
 
-## Outcomes
+## 结果
 
-- Replaced the mirrored prompt-template layout with a single-entrypoint harness
-  layout.
-- Added durable knowledge surfaces under `docs/`.
-- Added plan lifecycle scaffolding under `plans/`.
-- Added a minimal executable structure check under `checks/`.
-- Added evidence storage conventions under `evidence/`.
+- 用单入口 harness 布局替换了镜像式 prompt-template 布局。
+- 在 `docs/` 下补充了 durable knowledge surface。
+- 在 `plans/` 下补充了计划生命周期骨架。
+- 在 `checks/` 下补充了最小可执行结构检查。
+- 在 `evidence/` 下补充了证据存放约定。
 
-## Status
+## 状态
 
-Current phase: Completed
-Next action: None
+当前阶段：已完成
+下一步动作：无

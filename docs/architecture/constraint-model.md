@@ -1,9 +1,9 @@
-# Constraint Model
+# 约束模型
 
 这份模板把 harness 中的约束拆成两个正交维度：`cognition` 和
 `constraint`。
 
-## 1. Cognition
+## 1. Cognition 维度
 
 `cognition` 关注 agent 应该如何理解和推进工作，例如：
 
@@ -18,7 +18,7 @@
 - `docs/`
 - `plans/`
 
-## 2. Constraint
+## 2. Constraint 维度
 
 `constraint` 关注 agent 必须满足什么，例如：
 
@@ -31,9 +31,9 @@
 
 - `checks/`
 - CI
-- 必要时的 release gates
+- 必要时的 release gate
 
-## Guide And Sensor Split
+## Guide / Sensor 拆分
 
 还可以把同一套 harness 看成两层：
 
@@ -49,7 +49,7 @@
 | Guide | `AGENTS.md`, `docs/`, `plans/PLANS.md` |
 | Sensor | `checks/`, CI, `evidence/` |
 
-## Placement Matrix
+## 放置矩阵
 
 | 问题 | 放在哪里 |
 | --- | --- |
@@ -60,7 +60,7 @@
 | 这会阻断交付或发布吗？ | CI |
 | 这需要证明做过了吗？ | `evidence/` |
 
-## Promotion Rule
+## 规则晋升路径
 
 推荐使用下面的晋升路径：
 
